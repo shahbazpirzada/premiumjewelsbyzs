@@ -1,0 +1,6 @@
+{
+  "name": "Premium Jewels by ZS — Fine Luxury Jewelry",
+  "description": "Discover handcrafted anti-tarnish stainless steel, 18K gold vermeil, and zircon diamond-cut jewelry. Shop rings, bracelets, earrings, and pendants with nationwide delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
